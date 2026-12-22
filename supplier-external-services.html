@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>External Services Policy (Supplier Plugin) · Importify</title>
+  <link rel="icon" type="image/png" href="https://legal.importify.co.za/importify_favicon_whitebg.png">
+  <!-- Tailwind via CDN (no build step, ready for GitHub Pages) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome for the small icons (consistent with original) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Optional: subtle font improvement -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+  <style>
+    /* small custom smoothness */
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .list-item p { margin-bottom: 0; }
+    /* preserve original link hover style */
+    .link-purple { color: #8b5cf6; font-weight: 500; text-decoration: underline; }
+    .link-purple:hover { color: #1e293b; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.9em; background-color: #f1f5f9; padding: 0.15rem 0.35rem; border-radius: 0.25rem; color: #0f172a; }
+  </style>
+</head>
+<body class="bg-white text-gray-500 antialiased">
+
+  <!-- EXTERNAL SERVICES PAGE – modern, minimal, no header/footer, just content -->
+  <section class="max-lg:mt-20 py-20 md:py-23 lg:pt-40 lg:pb-26 xl:pt-48 xl:pb-32 px-3 2xs:px-4 sm:px-5 xl:px-8">
+    <div class="container mx-auto text-gray-500">
+      <div class="max-w-230 mx-auto">
+
+        <!-- Heading -->
+        <div class="pb-11 xs:pb-12 xl:pb-15 mb-11 xs:mb-12 xl:mb-15 border-b border-gray-300">
+          <h1 class="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-bold tracking-tight text-black leading-none">
+            External Services Policy
+          </h1>
+          <p class="text-17px 2xs:text-18px xl:text-20px mt-4 xl:mt-6 text-gray-600">
+            Importify B2B Supplier Sync (WordPress Plugin)
+          </p>
+          <p class="text-sm sm:text-base mt-2">
+            Last Modified on: <span class="font-semibold text-gray-800">22nd December 2026</span>
+          </p>
+        </div>
+
+        <!-- Intro Paragraph -->
+        <p class="2xs:max-lg:text-17px xl:text-18px">
+          The <strong>Importify B2B Supplier Sync</strong> WordPress plugin connects to external Importify services to provide supplier authentication, product synchronization, merchant distribution, and marketplace features. This page discloses exactly what external services are used, what data is transmitted, and when those connections occur.
+        </p>
+
+        <!-- Service 1 -->
+        <section class="mt-8 sm:mt-12 text-slate-700">
+          <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4 sm:mb-6 flex items-center gap-3">
+            <span class="text-indigo-600">1.</span>
+            <span>Importify Core API</span>
+          </h3>
+
+          <div class="p-5 sm:p-6 bg-slate-50 border border-slate-200 rounded-xl space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-4 border-b border-slate-200">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Domain / Base URL</p>
+                <p class="text-base sm:text-lg font-medium text-slate-900 mt-1">
+                  <a href="https://importify.co.za/api/" class="link-purple">https://importify.co.za/api/</a>
+                </p>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Provider</p>
+                <p class="text-base sm:text-lg font-medium text-slate-900 mt-1">Importify</p>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-plug text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Why the plugin connects</span>
+              </h4>
+              <ul class="list-disc space-y-2 ml-5 text-base sm:text-lg">
+                <li>Validate account tokens and identify supplier account status.</li>
+                <li>Create and update supplier catalog records and merchant connection states.</li>
+                <li>Save marketplace publishing settings.</li>
+                <li>Upload and sync product image references and SKU sync state.</li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-database text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>What data is sent to this service</span>
+              </h4>
+              <ul class="list-disc space-y-2 ml-5 text-base sm:text-lg">
+                <li><strong>Authentication data:</strong> Account API token, supplier ID, and authorization token header.</li>
+                <li><strong>Account/profile data:</strong> Returned from token validation flows (for example: username, email, business name, premium/trial status, and supplier endpoint/token metadata).</li>
+                <li><strong>Product/catalog data you choose to sync:</strong> Product title, description, SKU, price, stock, category/tag/brand mappings, image URLs, and active status.</li>
+                <li><strong>Marketplace settings:</strong> Publish toggle, selected categories/tags/brands, currency, and currency symbol.</li>
+                <li><strong>Merchant connection actions:</strong> Connection ID and approval status changes.</li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-clock text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>When data is sent</span>
+              </h4>
+              <ul class="list-disc space-y-2 ml-5 text-base sm:text-lg">
+                <li>On account connect/validate actions in plugin settings.</li>
+                <li>On dashboard/settings loads that refresh account/supplier token metadata.</li>
+                <li>On product sync, product update/delete/toggle actions, bulk status actions, and SKU registration.</li>
+                <li>On marketplace settings save/update operations.</li>
+                <li>On image upload and image synchronization operations.</li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-code text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Related code paths (evidence)</span>
+              </h4>
+              <ul class="list-disc space-y-2 ml-5 text-base sm:text-lg">
+                <li><code>includes/class-api-client.php</code> (requests to <code>auth/*</code> and <code>v2/*</code> endpoints)</li>
+                <li><code>admin/dashboard.php</code> (account token validation and supplier <code>products.json</code>/stat calls)</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Service 2 -->
+        <section class="mt-8 sm:mt-12 text-slate-700">
+          <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4 sm:mb-6 flex items-center gap-3">
+            <span class="text-indigo-600">2.</span>
+            <span>Importify Marketplace / Public Catalog Delivery</span>
+          </h3>
+
+          <div class="p-5 sm:p-6 bg-slate-50 border border-slate-200 rounded-xl space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-4 border-b border-slate-200">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Domain / Base URL</p>
+                <p class="text-base sm:text-lg font-medium text-slate-900 mt-1">
+                  <a href="https://items.importify.co.za/" class="link-purple">https://items.importify.co.za/</a>
+                </p>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Provider</p>
+                <p class="text-base sm:text-lg font-medium text-slate-900 mt-1">Importify</p>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-plug text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Why the plugin connects</span>
+              </h4>
+              <ul class="list-disc space-y-2 ml-5 text-base sm:text-lg">
+                <li>Fetch supplier public <code>products.json</code> for product counts/stats and dashboard previews.</li>
+                <li>Serve supplier catalog feeds used by merchant import flows.</li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-database text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>What data is sent to this service</span>
+              </h4>
+              <ul class="list-disc space-y-2 ml-5 text-base sm:text-lg">
+                <li>Supplier identifier in the request path (for example: <code>/{supplier_id}/products.json</code>).</li>
+                <li>Standard web request metadata handled by normal HTTPS traffic (for example: IP address and user-agent at the transport level).</li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-clock text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>When data is sent</span>
+              </h4>
+              <ul class="list-disc space-y-2 ml-5 text-base sm:text-lg">
+                <li>On dashboard stats and product-count fetches.</li>
+                <li>When public supplier catalog URLs are accessed for merchant import workflows.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Legal & Related Policies -->
+        <h3 class="text-24px 2xs:text-26px sm:text-30px mt-8 sm:mt-12 mb-3 sm:mb-5 font-semibold text-gray-800" style="font-size: 24px;">
+          <span>3.</span> Related Legal Documents
+        </h3>
+        <p class="2xs:max-lg:text-17px xl:text-18px mb-4">
+          Use of these external services is governed by Importify's broader terms and privacy practices:
+        </p>
+        <ul class="list-disc space-y-3 xs:space-y-4 ml-4">
+          <li class="list-item"><p class="2xs:max-lg:text-17px xl:text-18px"><strong>Terms of Service:</strong> <a href="https://importify.co.za/tos" class="link-purple">https://importify.co.za/tos</a></p></li>
+          <li class="list-item"><p class="2xs:max-lg:text-17px xl:text-18px"><strong>Privacy Policy:</strong> <a href="https://importify.co.za/privacy-policy" class="link-purple">https://importify.co.za/privacy-policy</a></p></li>
+        </ul>
+
+        <!-- Contact -->
+        <h3 class="text-24px 2xs:text-26px sm:text-30px mt-8 sm:mt-12 mb-3 sm:mb-5 font-semibold text-gray-800" style="font-size: 24px;">
+          <span>4.</span> Contact
+        </h3>
+        <p class="2xs:max-lg:text-17px xl:text-18px">
+          If you have any questions about how the Importify B2B Supplier Sync plugin communicates with our external services, please contact us at
+          <a href="mailto:help@importify.co.za" class="link-purple">help@importify.co.za</a>.
+        </p>
+
+      </div><!-- end max-w-230 -->
+    </div><!-- end container -->
+  </section>
+  <!-- END EXTERNAL SERVICES PAGE -->
+
+</body>
+</html>

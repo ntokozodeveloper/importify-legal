@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>External Services Policy (Merchant Plugin) · Importify</title>
+  <link rel="icon" type="image/png" href="https://legal.importify.co.za/importify_favicon_whitebg.png">
+  <!-- Tailwind via CDN (no build step, ready for GitHub Pages) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome for the small icons (consistent with original) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Optional: subtle font improvement -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+  <style>
+    /* small custom smoothness */
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .list-item p { margin-bottom: 0; }
+    /* preserve original link hover style */
+    .link-purple { color: #8b5cf6; font-weight: 500; text-decoration: underline; }
+    .link-purple:hover { color: #1e293b; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.9em; background-color: #f1f5f9; padding: 0.15rem 0.35rem; border-radius: 0.25rem; color: #0f172a; }
+  </style>
+</head>
+<body class="bg-white text-gray-500 antialiased">
+
+  <!-- EXTERNAL SERVICES PAGE – modern, minimal, no header/footer, just content -->
+  <section class="max-lg:mt-20 py-20 md:py-23 lg:pt-40 lg:pb-26 xl:pt-48 xl:pb-32 px-3 2xs:px-4 sm:px-5 xl:px-8">
+    <div class="container mx-auto text-gray-500">
+      <div class="max-w-230 mx-auto">
+
+        <!-- Heading -->
+        <div class="pb-11 xs:pb-12 xl:pb-15 mb-11 xs:mb-12 xl:mb-15 border-b border-gray-300">
+          <h1 class="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-bold tracking-tight text-black leading-none">
+            External Services Policy
+          </h1>
+          <p class="text-17px 2xs:text-18px xl:text-20px mt-4 xl:mt-6 text-gray-600">
+            ProductSync Merchant for Importify (WordPress Plugin)
+          </p>
+          <p class="text-sm sm:text-base mt-2">
+            Last Modified on: <span class="font-semibold text-gray-800">22nd December 2026</span>
+          </p>
+        </div>
+
+        <!-- Intro Paragraph -->
+        <p class="2xs:max-lg:text-17px xl:text-18px">
+          The <strong>ProductSync Merchant for Importify</strong> WordPress plugin relies on external HTTP endpoints to import products, process images, validate account status, and optionally provide AI SEO enhancements. This page discloses how catalog distribution works, what external services are used, what data is transmitted, and when those connections occur.
+        </p>
+
+        <!-- How Catalog Distribution Works -->
+        <section class="mt-8 sm:mt-12 text-slate-700">
+          <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4 sm:mb-6 flex items-center gap-3">
+            <span class="text-indigo-600"><i class="fa-solid fa-arrows-rotate text-xl sm:text-2xl" aria-hidden="true"></i></span>
+            <span>How Catalog Distribution Works</span>
+          </h3>
+          <div class="p-5 sm:p-6 bg-indigo-50/50 border-l-4 border-indigo-600 rounded-r-xl space-y-4">
+            <p class="text-base sm:text-lg leading-relaxed text-slate-700">
+              Automated scheduled catalog updates are driven on the supplier side. Suppliers use the companion
+              <a href="https://wordpress.org/plugins/importify-b2b-supplier-sync/" class="link-purple">Importify B2B Supplier Sync</a>
+              plugin and Importify web services to publish selected categories, brands, and tags.
+            </p>
+            <ul class="list-disc space-y-2 ml-5 text-base sm:text-lg text-slate-700">
+              <li><strong>20-Hour Refresh Cycle:</strong> Supplier catalogs refresh automatically every 20 hours to detect new items, stock changes, and price adjustments.</li>
+              <li><strong>Merchant Workflow:</strong> The merchant plugin retrieves refreshed supplier feeds, allowing store owners to browse new releases in <strong>Products</strong>, review active items in <strong>Imported Products</strong>, and reconcile stock and pricing in <strong>Supplier Catalog Reference</strong>.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Important Note on AI -->
+        <div class="mt-8 p-4 sm:p-5 bg-slate-50 border border-slate-200 rounded-xl">
+          <p class="text-base sm:text-lg text-slate-700 leading-relaxed">
+            <strong>Important Note on AI:</strong> Built-in SEO metadata is generated entirely on your server from local product data. The plugin includes an <em>optional, opt-in</em> AI enhancement feature. No data is sent to AI providers unless you explicitly enter and test your own API key. Keys are stored locally in your WordPress database.
+          </p>
+        </div>
+
+        <!-- Service 1 -->
+        <section class="mt-8 sm:mt-12 text-slate-700">
+          <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4 sm:mb-6 flex items-center gap-3">
+            <span class="text-indigo-600">1.</span>
+            <span>Importify Core API</span>
+          </h3>
+
+          <div class="p-5 sm:p-6 bg-slate-50 border border-slate-200 rounded-xl space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-4 border-b border-slate-200">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Service Domain</p>
+                <p class="text-base sm:text-lg font-medium text-slate-900 mt-1">
+                  <a href="https://importify.co.za/api/" class="link-purple">https://importify.co.za/api/</a>
+                </p>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Provider</p>
+                <p class="text-base sm:text-lg font-medium text-slate-900 mt-1">Importify</p>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-plug text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Purpose</span>
+              </h4>
+              <p class="text-base sm:text-lg">Validates merchant tokens, fetches marketplace catalogs, manages supplier approvals, and processes import sync requests.</p>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-database text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Data Sent</span>
+              </h4>
+              <p class="text-base sm:text-lg">Account API keys, supplier IDs, product identifiers, price/stock update payloads, and authorization headers.</p>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-clock text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Trigger Event</span>
+              </h4>
+              <p class="text-base sm:text-lg">Account authentication, browsing marketplace items, updating product mappings, and executing stock/price syncs.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Service 2 -->
+        <section class="mt-8 sm:mt-12 text-slate-700">
+          <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4 sm:mb-6 flex items-center gap-3">
+            <span class="text-indigo-600">2.</span>
+            <span>Importify Marketplace &amp; Catalog Delivery</span>
+          </h3>
+
+          <div class="p-5 sm:p-6 bg-slate-50 border border-slate-200 rounded-xl space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-4 border-b border-slate-200">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Service Domain</p>
+                <p class="text-base sm:text-lg font-medium text-slate-900 mt-1">
+                  <a href="https://items.importify.co.za/" class="link-purple">https://items.importify.co.za/</a>
+                </p>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Provider</p>
+                <p class="text-base sm:text-lg font-medium text-slate-900 mt-1">Importify</p>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-plug text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Purpose</span>
+              </h4>
+              <p class="text-base sm:text-lg">Fetches public supplier <code>products.json</code> feeds for search and catalog browsing.</p>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-database text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Data Sent</span>
+              </h4>
+              <p class="text-base sm:text-lg">Supplier ID path parameters and catalog search query parameters.</p>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-clock text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Trigger Event</span>
+              </h4>
+              <p class="text-base sm:text-lg">Browsing or searching supplier catalogs in the merchant interface.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Service 3 -->
+        <section class="mt-8 sm:mt-12 text-slate-700">
+          <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4 sm:mb-6 flex items-center gap-3">
+            <span class="text-indigo-600">3.</span>
+            <span>Importify Image CDN / S3</span>
+          </h3>
+
+          <div class="p-5 sm:p-6 bg-slate-50 border border-slate-200 rounded-xl space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-4 border-b border-slate-200">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Service Domain</p>
+                <p class="text-base sm:text-lg font-medium text-slate-900 mt-1">
+                  <a href="https://content.importify.co.za/" class="link-purple">https://content.importify.co.za/</a>
+                </p>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Provider</p>
+                <p class="text-base sm:text-lg font-medium text-slate-900 mt-1">Importify / Amazon Web Services</p>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-plug text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Purpose</span>
+              </h4>
+              <p class="text-base sm:text-lg">Serves and proxies high-resolution product images to offload local server bandwidth.</p>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-database text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Data Sent</span>
+              </h4>
+              <p class="text-base sm:text-lg">Image URLs and standard HTTPS request headers.</p>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-clock text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Trigger Event</span>
+              </h4>
+              <p class="text-base sm:text-lg">Downloading or attaching supplier product media to WooCommerce.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Service 4 -->
+        <section class="mt-8 sm:mt-12 text-slate-700">
+          <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4 sm:mb-6 flex items-center gap-3">
+            <span class="text-indigo-600">4.</span>
+            <span>Optional AI Providers (Bring-Your-Own-Key)</span>
+          </h3>
+
+          <div class="p-5 sm:p-6 bg-slate-50 border border-slate-200 rounded-xl space-y-5">
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-robot text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Supported Providers</span>
+              </h4>
+              <ul class="list-disc space-y-2 ml-5 text-base sm:text-lg">
+                <li><strong>OpenAI:</strong> <code>https://api.openai.com/v1/</code></li>
+                <li><strong>Anthropic (Claude):</strong> <code>https://api.anthropic.com/v1/</code></li>
+                <li><strong>DeepSeek:</strong> <code>https://api.deepseek.com/v1/</code></li>
+                <li><strong>Mistral AI:</strong> <code>https://api.mistral.ai/v1/</code></li>
+                <li><strong>Google Gemini:</strong> <code>https://generativelanguage.googleapis.com/v1/</code></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-plug text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Purpose</span>
+              </h4>
+              <p class="text-base sm:text-lg">Allows merchants to optionally use their own API credentials for AI-assisted SEO content generation.</p>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-database text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Data Sent</span>
+              </h4>
+              <p class="text-base sm:text-lg">Merchant-provided API keys (for validation) and text generation prompts based on product details.</p>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-clock text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Trigger Event</span>
+              </h4>
+              <p class="text-base sm:text-lg">Only when a merchant explicitly saves an API key and triggers AI optimization.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Service 5 -->
+        <section class="mt-8 sm:mt-12 text-slate-700">
+          <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4 sm:mb-6 flex items-center gap-3">
+            <span class="text-indigo-600">5.</span>
+            <span>Google Fonts</span>
+          </h3>
+
+          <div class="p-5 sm:p-6 bg-slate-50 border border-slate-200 rounded-xl space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-4 border-b border-slate-200">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Service Domain</p>
+                <p class="text-base sm:text-lg font-medium text-slate-900 mt-1">
+                  <a href="https://fonts.gstatic.com/" class="link-purple">https://fonts.gstatic.com/</a>
+                </p>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Provider</p>
+                <p class="text-base sm:text-lg font-medium text-slate-900 mt-1">Google LLC</p>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-plug text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Purpose</span>
+              </h4>
+              <p class="text-base sm:text-lg">Renders the Inter font family on plugin admin pages.</p>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-database text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Data Sent</span>
+              </h4>
+              <p class="text-base sm:text-lg">Standard browser GET requests (IP address and browser user-agent).</p>
+            </div>
+
+            <div>
+              <h4 class="text-lg sm:text-xl font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-clock text-indigo-600 text-base" aria-hidden="true"></i>
+                <span>Trigger Event</span>
+              </h4>
+              <p class="text-base sm:text-lg">Loading designated plugin admin screens.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Legal & Related Policies -->
+        <h3 class="text-24px 2xs:text-26px sm:text-30px mt-8 sm:mt-12 mb-3 sm:mb-5 font-semibold text-gray-800" style="font-size: 24px;">
+          <span>6.</span> Related Legal Documents
+        </h3>
+        <p class="2xs:max-lg:text-17px xl:text-18px mb-4">
+          Use of these external services is governed by the following terms and privacy policies:
+        </p>
+        <ul class="list-disc space-y-3 xs:space-y-4 ml-4">
+          <li class="list-item"><p class="2xs:max-lg:text-17px xl:text-18px"><strong>Importify Terms of Service:</strong> <a href="https://legal.importify.co.za/terms.html" class="link-purple">https://legal.importify.co.za/terms.html</a></p></li>
+          <li class="list-item"><p class="2xs:max-lg:text-17px xl:text-18px"><strong>Importify Privacy Policy:</strong> <a href="https://legal.importify.co.za/privacy.html" class="link-purple">https://legal.importify.co.za/privacy.html</a></p></li>
+          <li class="list-item"><p class="2xs:max-lg:text-17px xl:text-18px"><strong>Google Privacy Policy:</strong> <a href="https://policies.google.com/privacy" class="link-purple">https://policies.google.com/privacy</a></p></li>
+        </ul>
+
+        <!-- Contact -->
+        <h3 class="text-24px 2xs:text-26px sm:text-30px mt-8 sm:mt-12 mb-3 sm:mb-5 font-semibold text-gray-800" style="font-size: 24px;">
+          <span>7.</span> Contact
+        </h3>
+        <p class="2xs:max-lg:text-17px xl:text-18px">
+          If you have any questions about how the ProductSync Merchant for Importify plugin communicates with external services, please contact us at
+          <a href="mailto:help@importify.co.za" class="link-purple">help@importify.co.za</a>.
+        </p>
+
+      </div><!-- end max-w-230 -->
+    </div><!-- end container -->
+  </section>
+  <!-- END EXTERNAL SERVICES PAGE -->
+
+</body>
+</html>
